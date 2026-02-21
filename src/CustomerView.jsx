@@ -1,16 +1,16 @@
-import React from 'react'
+import React from "react";
 
-const CustomerView = () => {
+const CustomerView = ({ customers }) => {
   return (
-    <div>
-      <h3>Customer List</h3>
-      <ul style={{listStyle: 'none'}}>
-        {customers.map((customer)=> {
-            <li>{customer}</li>
-        })}
+    <div style={{ marginTop: "20px" }}>
+      <h3 style={{ marginBottom: '10px'}}>Customer List</h3>
+      <ul style={{ listStyle: "none" }}>
+        {customers.map((customer) => (
+          <li>{customer}</li>
+        ))}
       </ul>
     </div>
-  )
-}
+  );
+};
 
-export default CustomerView
+export default CustomerView;
